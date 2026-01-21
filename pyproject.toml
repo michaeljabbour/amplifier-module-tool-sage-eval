@@ -1,0 +1,23 @@
+[project]
+name = "amplifier-module-tool-sage-eval"
+version = "1.0.0"
+description = "SAGE Evaluation tool - binary pass/fail and rubric-based evaluation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "amplifier-core>=0.1.0",
+    "google-genai>=1.0.0",
+]
+
+[project.entry-points."amplifier.modules"]
+tool-sage-eval = "amplifier_module_tool_sage_eval:mount"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
+
+[tool.pyright]
+typeCheckingMode = "basic"
